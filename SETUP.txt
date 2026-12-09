@@ -1,16 +1,2 @@
-CS 340 Project Two | Jim Misel
 
-1. Copy ProjectTwoDashboard.ipynb and CRUD_Python_Module.py into the same Codio folder.
-2. Copy the official Grazioso Salvare logo from code_files into that folder (PNG/JPG).
-3. Confirm your Project One MongoDB database aac and collection animals exist and that aacuser has access.
-4. Open the notebook, set the password in the connection cell (or AAC_PASSWORD), and run all cells.
-5. Open the external dashboard URL shown by JupyterDash. Port 8051 is used.
-6. Verify the initial Reset view, Water Rescue, Mountain or Wilderness, Disaster or Individual Tracking, then Reset again.
-7. Capture five real screenshots with logo and name visible; insert them in the README Word document.
-8. Do not publish actual credentials to GitHub. The submission ZIP uses a placeholder password.
 
-Use your course's existing versions of JupyterDash, Dash, dash-leaflet, pandas, Plotly and PyMongo. The notebook follows the provided JupyterDash starter. Do not upgrade the Codio packages unnecessarily.
-If setting up a new environment, use the course-compatible requirements.txt as a starting point.
-
-CSV-based filter verification only: reset 10000; water 17; mountain 5; disaster 4.
-No live MongoDB/Dash test was performed in the preparation environment.
