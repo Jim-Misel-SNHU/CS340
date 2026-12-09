@@ -1,0 +1,6 @@
+dash==2.18.2
+jupyter-dash==0.4.2
+dash-leaflet==1.0.15
+pandas>=1.5,<3
+plotly>=5,<6
+pymongo>=4,<5
